@@ -1,5 +1,77 @@
-BooksList条目规范：
-1.按月每个月单独建一个List<yyyyMM>.json，例如2026年12月的BooksList命名为List202612.json。
-2.json用于保存该月内仓库里新增的的文本文档和书籍文件，通常为txt,epub,azw3,pdf,html格式。
-3.json内需要保存的文件内容：文件名带后缀(filename)，文件大小(size)，文件在仓库的相对地址(location)，文件的raw直链(rawlink)。
-4.可以使用action自动化构建。
+PersonalFiction · BooksList 索引规范
+版本：1.0
+
+一、书籍目录
+1. 所有书籍目录统一登记在 BooksList/bookdirs.json 中；未登记的目录不纳入索引。
+2. 书籍目录及其任意层级子目录内的文件，只要扩展名属于以下七种之一，均作为书籍候选（扩展名大小写不敏感）：
+   .txt、.epub、.azw3、.pdf、.html、.mobi、.md
+3. .html 只收录单个 HTML 文件，只判断其本身是否为单文件 HTML，不扫描、不校验它是否引用外部 CSS、JS、图片等资源。
+4. 零字节文件同样收录并显示。
+5. 新增书籍目录时，把相对仓库根目录的 POSIX 路径追加到 bookdirs.json 的 directories 数组中；删除书籍目录前应先处理其索引条目。
+6. BooksList 目录本身（包括 rule.txt、bookdirs.json、List*.json）不属于书籍目录，不参与收录。
+
+BooksList/bookdirs.json 格式：
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Shanghai",
+  "timezoneNote": "北京时间（UTC+8）",
+  "directories": [
+    "Collectanea",
+    "Debugs"
+  ]
+}
+
+二、月度索引文件
+1. 每月一个索引文件：BooksList/List<yyyyMM>.json，例如 2026 年 12 月为 BooksList/List202612.json。
+2. 每份 JSON 的头部必须写明时区为北京时间。
+3. 文件归属月份按第一次上传时间（uploadtime）换算为北京时间（Asia/Shanghai，UTC+8）后取年月，以北京时间每月 1 日 00:00 为分界。
+4. 文件首次被收录后，后续修改、移动、改名、删除都在它原来所属月份的文件中处理，不改变归属月份。
+5. 首次建立索引时，对仓库中已存在的书籍按各自在 Git 历史中第一次新增提交的作者时间补录到对应月份。
+
+BooksList/List202612.json 格式：
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Shanghai",
+  "timezoneNote": "北京时间（UTC+8）",
+  "month": "2026-12",
+  "items": [
+    {
+      "filename": "看海的人 [日] 小林泰三.txt",
+      "size": 386280,
+      "location": "Collectanea/看海的人 [日] 小林泰三.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E7%9C%8B%E6%B5%B7%E7%9A%84%E4%BA%BA%20%5B%E6%97%A5%5D%20%E5%B0%8F%E6%9E%97%E6%B3%B0%E4%B8%89.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    }
+  ]
+}
+
+三、条目字段
+每个条目固定包含以下六个字段：
+1. filename：文件名（含扩展名），只写文件名部分，不写目录，保留原始大小写。
+2. size：非负整数，单位为字节，表示文件的实际大小。Git LFS 跟踪的文件必须记录原文件大小，不能记录 LFS 指针文件的大小。
+3. location：文件相对仓库根目录的 POSIX 路径，分隔符统一为 /，不以 / 或 ./ 开头，保留原始文件名。
+4. rawlink：文件在 main 分支的 raw 直链，固定格式：
+   https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/<经过 URL 编码的 location>
+   路径按 UTF-8 逐段百分号编码：空格编码为 %20，方括号编码为 %5B 和 %5D，中文等非 ASCII 字符按字节编码；保留 / 作为路径分隔符。rawlink 必须能由 location 唯一生成并与之一致。
+5. uploadtime：第一次上传时间，取文件第一次被新增到仓库的提交的作者提交时间（author date，Git 记录带时区的时间），换算为北京时间后按 YYYY-MM-DDTHH:MM:SS+08:00 格式记录；之后修改、移动、改名都不改变 uploadtime。
+6. updatetime：最新修改时间，取该文件最近一次被修改、移动或改名的提交的作者提交时间（author date），换算为北京时间后按 YYYY-MM-DDTHH:MM:SS+08:00 格式记录；新增时 updatetime 与 uploadtime 相同。
+
+四、排序与文件格式
+1. items 先按 filename 升序排序；filename 相同的，再按 location 升序排序。排序按 Unicode 码点顺序、区分大小写。
+2. 所有 JSON 使用 UTF-8（无 BOM），两空格缩进，中文不转义为 \uXXXX，文件末尾保留一个换行；不得出现尾随逗号。
+3. 同一 location 在所有月度索引中只能出现一次。
+
+五、文件变更处理
+1. 修改（文件大小或内容变化）：在所有 BooksList/List*.json 中按 location 找到原条目，更新 size 和 updatetime；uploadtime 与归属月份不变。
+2. 移动或改名：按 Git 的改名/移动关系或旧 location 找到原条目，更新 filename、location、rawlink、size 和 updatetime；uploadtime 与归属月份不变；更新后重新排序。
+3. 删除：从所属月份的 items 中移除该条目；该月其他条目不变。
+4. 若该月条目全部删除，保留该月 JSON 文件及空的 items 数组，不删除文件。
+5. 文件被改名或移动到不再属于允许格式的扩展名或不再位于已登记书籍目录时，从索引中移除该条目。
+
+六、GitHub Actions 自动化与校验
+1. 使用 GitHub Actions 自动维护索引：推送到 main 时触发。
+2. Action 生成的索引变更直接提交到 main，提交前必须先完成校验；校验失败不得提交或改动现有索引。
+3. Action 处理变更时，以一次推送前后仓库状态差异为准，区分新增、修改、移动/改名、删除，并按上述规则写入对应月份文件；对未建立索引的历史书籍按 Git 历史中第一次新增提交的作者时间补录。
+4. Action 提交仅修改 BooksList/List*.json 和 BooksList/bookdirs.json，同一时间只运行一个同步任务，推送冲突时先同步远端再重试。
+5. 校验内容至少包括：JSON 语法与格式；头部字段和时区；月份与文件名一致；条目六个字段齐全且类型正确；扩展名在允许列表内；size 与实际文件大小一致（LFS 文件取原文件大小）；location 合法、位于已登记书籍目录下且在仓库中存在；location 全局唯一；filename 与 location 一致；rawlink 与 location 一致且编码合法；uploadtime、updatetime 格式正确且 uploadtime 不晚于 updatetime；uploadtime 所在月份与文件月份一致；条目排序正确；整份索引无重复 location。

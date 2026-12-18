@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Shanghai",
+  "timezoneNote": "北京时间（UTC+8）",
+  "month": "2026-12",
+  "items": [
+    {
+      "filename": "三体全集.txt",
+      "size": 2730458,
+      "location": "Collectanea/三体全集.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E4%B8%89%E4%BD%93%E5%85%A8%E9%9B%86.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "云边咖啡馆.txt",
+      "size": 173166,
+      "location": "Collectanea/云边咖啡馆.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E4%BA%91%E8%BE%B9%E5%92%96%E5%95%A1%E9%A6%86.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "云边有个小卖部.txt",
+      "size": 342048,
+      "location": "Debugs/云边有个小卖部.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E4%BA%91%E8%BE%B9%E6%9C%89%E4%B8%AA%E5%B0%8F%E5%8D%96%E9%83%A8.txt",
+      "uploadtime": "2026-12-18T11:59:54+08:00",
+      "updatetime": "2026-12-18T11:59:54+08:00"
+    },
+    {
+      "filename": "从你的全世界路过.txt",
+      "size": 353412,
+      "location": "Debugs/从你的全世界路过.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E4%BB%8E%E4%BD%A0%E7%9A%84%E5%85%A8%E4%B8%96%E7%95%8C%E8%B7%AF%E8%BF%87.txt",
+      "uploadtime": "2026-12-18T11:59:04+08:00",
+      "updatetime": "2026-12-18T11:59:04+08:00"
+    },
+    {
+      "filename": "偷偷藏不住.txt",
+      "size": 1235358,
+      "location": "Collectanea/偷偷藏不住.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E5%81%B7%E5%81%B7%E8%97%8F%E4%B8%8D%E4%BD%8F.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "十日终焉.txt",
+      "size": 9085722,
+      "location": "Debugs/十日终焉.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89.txt",
+      "uploadtime": "2026-12-18T11:59:04+08:00",
+      "updatetime": "2026-12-18T11:59:04+08:00"
+    },
+    {
+      "filename": "夏日终曲.txt",
+      "size": 404969,
+      "location": "Collectanea/夏日终曲.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E5%A4%8F%E6%97%A5%E7%BB%88%E6%9B%B2.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "天官赐福.txt",
+      "size": 3487284,
+      "location": "Collectanea/天官赐福.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E5%A4%A9%E5%AE%98%E8%B5%90%E7%A6%8F.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "她的山，她的海.txt",
+      "size": 717726,
+      "location": "Collectanea/她的山，她的海.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E5%A5%B9%E7%9A%84%E5%B1%B1%EF%BC%8C%E5%A5%B9%E7%9A%84%E6%B5%B7.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "如何杀死我最好的朋友.txt",
+      "size": 411157,
+      "location": "Debugs/如何杀死我最好的朋友.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E5%A6%82%E4%BD%95%E6%9D%80%E6%AD%BB%E6%88%91%E6%9C%80%E5%A5%BD%E7%9A%84%E6%9C%8B%E5%8F%8B.txt",
+      "uploadtime": "2026-12-18T11:59:04+08:00",
+      "updatetime": "2026-12-18T11:59:04+08:00"
+    },
+    {
+      "filename": "嫌疑人X的献身(台版).txt",
+      "size": 388834,
+      "location": "Collectanea/嫌疑人X的献身(台版).txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E5%AB%8C%E7%96%91%E4%BA%BAX%E7%9A%84%E7%8C%AE%E8%BA%AB%28%E5%8F%B0%E7%89%88%29.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "我在惊悚游戏里封神.txt",
+      "size": 7873938,
+      "location": "Debugs/我在惊悚游戏里封神.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E6%88%91%E5%9C%A8%E6%83%8A%E6%82%9A%E6%B8%B8%E6%88%8F%E9%87%8C%E5%B0%81%E7%A5%9E.txt",
+      "uploadtime": "2026-12-18T11:59:04+08:00",
+      "updatetime": "2026-12-18T11:59:04+08:00"
+    },
+    {
+      "filename": "撒野.txt",
+      "size": 2794078,
+      "location": "Collectanea/撒野.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E6%92%92%E9%87%8E.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "放学等我.txt",
+      "size": 1213316,
+      "location": "Collectanea/放学等我.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E6%94%BE%E5%AD%A6%E7%AD%89%E6%88%91.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "欢迎进入梦魇直播间.txt",
+      "size": 12652180,
+      "location": "Debugs/欢迎进入梦魇直播间.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E6%AC%A2%E8%BF%8E%E8%BF%9B%E5%85%A5%E6%A2%A6%E9%AD%87%E7%9B%B4%E6%92%AD%E9%97%B4.txt",
+      "uploadtime": "2026-12-18T11:59:04+08:00",
+      "updatetime": "2026-12-18T11:59:04+08:00"
+    },
+    {
+      "filename": "海棠微雨共归途.txt",
+      "size": 4965289,
+      "location": "Collectanea/海棠微雨共归途.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E6%B5%B7%E6%A3%A0%E5%BE%AE%E9%9B%A8%E5%85%B1%E5%BD%92%E9%80%94.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "盛夏方程式.txt",
+      "size": 623859,
+      "location": "Debugs/盛夏方程式.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Debugs/%E7%9B%9B%E5%A4%8F%E6%96%B9%E7%A8%8B%E5%BC%8F.txt",
+      "uploadtime": "2026-12-18T11:59:04+08:00",
+      "updatetime": "2026-12-18T11:59:04+08:00"
+    },
+    {
+      "filename": "看海的人 [日] 小林泰三.txt",
+      "size": 386280,
+      "location": "Collectanea/看海的人 [日] 小林泰三.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E7%9C%8B%E6%B5%B7%E7%9A%84%E4%BA%BA%20%5B%E6%97%A5%5D%20%E5%B0%8F%E6%9E%97%E6%B3%B0%E4%B8%89.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "这题超纲了.txt",
+      "size": 1282031,
+      "location": "Collectanea/这题超纲了.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E8%BF%99%E9%A2%98%E8%B6%85%E7%BA%B2%E4%BA%86.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    },
+    {
+      "filename": "默读.txt",
+      "size": 774525,
+      "location": "Collectanea/默读.txt",
+      "rawlink": "https://raw.githubusercontent.com/LiueCreater/PersonalFiction/refs/heads/main/Collectanea/%E9%BB%98%E8%AF%BB.txt",
+      "uploadtime": "2026-12-18T12:06:04+08:00",
+      "updatetime": "2026-12-18T12:06:04+08:00"
+    }
+  ]
+}

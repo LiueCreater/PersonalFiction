@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Asia/Shanghai",
+  "timezoneNote": "北京时间（UTC+8）",
+  "directories": [
+    "Collectanea",
+    "Debugs"
+  ]
+}
