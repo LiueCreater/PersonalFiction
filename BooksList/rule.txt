@@ -1,2 +1,4 @@
 BooksList条目规范：
-1.按月分，每个月单独建一个List<yyyyMM>.json，例如2026年12月的BooksList命名为List202612.json
+1.按月每个月单独建一个List<yyyyMM>.json，例如2026年12月的BooksList命名为List202612.json
+2.json用于保存该月内仓库里新增的的文本文档和书籍文件，通常为txt,epub,azw3,pdf,html格式。
+3.json内需要保存的文件内容：文件名(filename)，文件大小(size)，文件
