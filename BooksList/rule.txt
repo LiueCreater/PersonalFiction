@@ -1,0 +1,2 @@
+BooksList条目规范：
+1.按月分，每个月单独建一个List<yyyyMM>.json，例如2026年12月的BooksList命名为List202612.json
