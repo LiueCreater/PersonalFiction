@@ -1,0 +1,31 @@
+name: Cleanup misuploaded Liu Cixin novels in root
+
+on:
+  push:
+    paths:
+      - '.github/workflows/cleanup-root-liucixin.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove 43 misuploaded root txt files
+        run: |
+          mapfile -d '' files < <(find . -maxdepth 1 -type f -name '*刘慈欣.txt' -print0)
+          count=${#files[@]}
+          echo "Found $count root files matching *刘慈欣.txt"
+          if [ "$count" -ne 43 ]; then
+            echo "Expected 43 files, aborting"
+            exit 1
+          fi
+          printf '%s\n' "${files[@]}"
+          for f in "${files[@]}"; do rm -f -- "$f"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: remove 43 misuploaded Liu Cixin novels from root"
+          git push
